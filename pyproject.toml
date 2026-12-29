@@ -1,0 +1,10 @@
+[project]
+name = "ai-governance-framework"
+version = "0.1.0"
+description = "Practical AI risk register validation and release-readiness reporting."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.ruff]
+line-length = 100

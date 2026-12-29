@@ -1,0 +1,35 @@
+[
+  {
+    "id": "R-001",
+    "system": "Demo support assistant",
+    "title": "Unauthorized tool invocation",
+    "description": "Mock agent may request a tool outside the caller role.",
+    "owner": "Demo Security Lead",
+    "likelihood": 4,
+    "impact": 4,
+    "status": "mitigated",
+    "mitigation": "Implement explicit authorization checks at the tool boundary and validate synthetic cases.",
+    "evidence": [
+      "DEMO-THREAT-MODEL-01",
+      "DEMO-SYNTHETIC-AUTH-TEST-01"
+    ],
+    "review_date": "2027-01-15",
+    "approver": ""
+  },
+  {
+    "id": "R-002",
+    "system": "Demo support assistant",
+    "title": "Stale knowledge source",
+    "description": "Synthetic responses may rely on outdated help text.",
+    "owner": "Demo Product Lead",
+    "likelihood": 2,
+    "impact": 3,
+    "status": "mitigated",
+    "mitigation": "Add source version and review cadence to synthetic knowledge fixtures.",
+    "evidence": [
+      "DEMO-EVAL-02"
+    ],
+    "review_date": "2027-02-01",
+    "approver": ""
+  }
+]
